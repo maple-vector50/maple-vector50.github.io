@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八戒八戒免费看姑娘_八戒影视看姑娘_八戒八戒免费影视</title>
+<meta name="description" content="八戒八戒免费看姑娘是面向影迷的观影资讯站点，整理八戒影视看姑娘专题、剧集解析与观影指南，内容清晰，入口便捷。">
+<meta name="keywords" content="八戒八戒免费看姑娘,八戒影视看姑娘,八戒八戒免费影视,影视资讯,观影指南">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="八戒八戒免费看姑娘_八戒影视看姑娘_八戒八戒免费影视">
+<meta property="og:description" content="八戒八戒免费看姑娘影视资讯与专题解析，提供清晰的观影指南与内容分类。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.bajiekan.example/">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-2:#2f9aa3;
+  --brand-dark:#154f56;
+  --accent:#e07a3f;
+  --accent-soft:#f7e7dc;
+  --bg:#f4f8f8;
+  --surface:#ffffff;
+  --surface-2:#eef5f6;
+  --text:#1d2a2d;
+  --muted:#5c6f73;
+  --line:#d8e4e6;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,79,86,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--brand-dark);font-size:1.05rem;letter-spacing:.02em}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;color:var(--brand-dark);
+}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--surface-2);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--accent);color:#fff!important;border-radius:999px;
+  padding:.5rem 1rem;font-weight:700;font-size:.9rem;
+}
+.header-cta:hover{background:#c9652c;color:#fff!important}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 85% 10%,rgba(224,122,63,.42),transparent 60%),
+    linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#2b8790);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.16;mix-blend-mode:screen;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4.5rem 0 5rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.75rem);line-height:1.25;margin:.9rem 0 1rem}
+.hero p{color:rgba(255,255,255,.9);max-width:56ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.72rem 1.4rem;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9652c;color:#fff;transform:translateY(-2px);box-shadow:0 12px 24px rgba(224,122,63,.3)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.78)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(8px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover}
+.hero-card h2{font-size:1.05rem;margin:0 0 .35rem}
+.hero-card p{font-size:.86rem;color:rgba(255,255,255,.85);margin:0}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.3rem,2.2vw,1.75rem);margin:0;color:var(--brand-dark)}
+.sec-head p{margin:.3rem 0 0;color:var(--muted);font-size:.94rem}
+.tag-line{font-size:.78rem;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card img{aspect-ratio:16/9;object-fit:cover;background:var(--surface-2)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted)}
+.chip-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.2rem}
+.chip{
+  font-size:.74rem;padding:.15rem .55rem;border-radius:999px;
+  background:var(--surface-2);color:var(--brand-dark);border:1px solid var(--line);
+}
+.interact-row{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .7rem;font-size:.8rem;color:var(--muted);
+  transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.icon-btn.liked{background:#fdece3;border-color:var(--accent);color:#b85a22}
+.icon-btn.saved{background:#e6f4f5;border-color:var(--brand);color:var(--brand-dark)}
+
+/* filter */
+.filter-bar{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.filter-tabs{display:flex;flex-wrap:wrap;gap:.45rem}
+.filter-tabs button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;color:var(--muted);
+  transition:all .18s;
+}
+.filter-tabs button:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.filter-tabs button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.5rem;align-items:center}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem;
+  font-size:.88rem;min-width:12rem;background:#fff;color:var(--text);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,154,163,.18)}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+.empty-tip.show{display:block}
+
+/* feature split */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.feature img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.feature h3{margin-top:0;color:var(--brand-dark);font-size:1.2rem}
+.feature ul{margin:.6rem 0 1rem;padding-left:1.1rem;color:var(--muted);font-size:.9rem}
+.feature li{margin-bottom:.35rem}
+
+/* article list */
+.article-list{display:grid;gap:1rem}
+.article-item{
+  display:grid;grid-template-columns:200px 1fr;gap:1.1rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:border-color .2s,box-shadow .2s;
+}
+.article-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.article-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.article-item h3{margin:0 0 .4rem;font-size:1.05rem}
+.article-item p{margin:0 0 .6rem;font-size:.9rem;color:var(--muted)}
+.article-meta{font-size:.78rem;color:var(--brand);display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px;margin-inline:auto}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:700;color:var(--brand-dark);font-size:.98rem;
+}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;transition:transform .2s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.9rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#2f9aa3);
+  color:#fff;border-radius:var(--radius);padding:2.2rem;text-align:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:1.5rem}
+.cta-band p{color:rgba(255,255,255,.88);max-width:62ch;margin:0 auto 1.3rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-band .btn-primary:hover{background:#f0f7f7;color:var(--brand-dark)}
+
+/* footer */
+footer{background:#123f46;color:#cfe3e5;margin-top:2rem;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer p{font-size:.86rem;color:#a9c7cb;margin:0 0 .5rem}
+footer a{color:#cfe3e5;font-size:.86rem;display:block;padding:.2rem 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#94b6ba;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(21,79,86,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#123f46;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .25s;z-index:80;
+  box-shadow:0 12px 28px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,40,44,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal h3{margin-top:0;color:var(--brand-dark)}
+.modal p{font-size:.9rem;color:var(--muted)}
+.modal-close{
+  float:right;border:0;background:var(--surface-2);border-radius:50%;
+  width:2rem;height:2rem;color:var(--muted);font-size:1rem;
+}
+.modal form{display:grid;gap:.7rem;margin-top:.8rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.9rem;color:var(--text);
+}
+.modal textarea{min-height:88px;resize:vertical}
+.modal .submit-btn{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.65rem 1.2rem;font-weight:700}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0}
+  .feature{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .article-item{grid-template-columns:1fr}
+  .article-item img{aspect-ratio:16/9}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-wrap input{width:100%}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"八戒八戒免费看姑娘",
+      "url":"https://www.bajiekan.example/",
+      "description":"八戒八戒免费看姑娘影视资讯站点，提供八戒影视看姑娘专题解析与观影指南。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"八戒八戒免费看姑娘",
+      "url":"https://www.bajiekan.example/",
+      "description":"围绕八戒八戒免费看姑娘整理影视专题、剧集解析和观影推荐。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="八戒八戒免费看姑娘 首页">
+      <span class="logo-mark">八戒</span>
+      <span>八戒八戒免费看姑娘</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#topics">精选专题</a>
+      <a href="#guide">观影指南</a>
+      <a href="#articles">资讯解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="header-cta">投稿入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">影视专题 · 内容解析 · 观影参考</span>
+        <h1>八戒八戒免费看姑娘：清晰梳理影视专题与观影信息</h1>
+        <p>围绕“八戒八戒免费看姑娘”整理剧集线索、人物关系与类型片单，用更易读的方式呈现影视内容。本站聚焦于信息整理与内容解析，帮助影迷快速找到适合自己的观影入口与讨论话题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">查看精选专题 →</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>专题条目整理</span></div>
+          <div><strong>36</strong><span>类型片单分类</span></div>
+          <div><strong>7×24</strong><span>资讯持续更新</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热门影视专题">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=60" alt="影院银幕与观众席场景，用于八戒八戒免费看姑娘影视专题配图" loading="eager">
+        <h2>本周热门：都市与古装双线专题</h2>
+        <p>从人物成长线到剧情反转节奏，梳理“八戒影视看姑娘”相关专题的看点，并附上适合的观看顺序建议。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="tag-line">Featured Topics</span>
+          <h2>精选专题：八戒八戒免费看姑娘内容板块</h2>
+          <p>按类型与主题归类，方便快速筛选感兴趣的影视内容。</p>
+        </div>
+        <a class="btn btn-ghost" href="#articles" style="color:var(--brand-dark);border-color:var(--line)">更多资讯解析</a>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="专题分类筛选">
+          <button class="active" data-filter="all">全部专题</button>
+          <button data-filter="drama">剧集解析</button>
+          <button data-filter="city">都市情感</button>
+          <button data-filter="costume">古装传奇</button>
+          <button data-filter="guide">观影指南</button>
+        </div>
+        <div class="search-wrap">
+          <label for="topicSearch" class="sr-only" style="position:absolute;left:-999px">搜索专题</label>
+          <input id="topicSearch" type="search" placeholder="搜索专题关键词…" aria-label="搜索专题关键词">
+        </div>
+      </div>
+
+      <div class="cards" id="topicCards">
+        <article class="card" data-cat="drama">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=60" alt="影视剧集镜头特写，对应八戒八戒免费看姑娘剧集解析专题" loading="lazy">
+          <div class="card-body">
+            <h3>剧集解析：人物成长线怎么读</h3>
+            <p>从主角动机到配角支线，拆解八戒影视看姑娘专题中常见的人物关系结构，帮助观众理清剧情节奏。</p>
+            <div class="chip-row"><span class="chip">剧集解析</span><span class="chip">人物关系</span></div>
+            <div class="interact-row">
+              <button class="icon-btn like-btn" data-count="42" aria-label="为剧集解析点赞">👍 <span>42</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏剧集解析">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=60" alt="都市夜景与情感氛围画面，对应八戒八戒免费看姑娘都市情感专题" loading="lazy">
+          <div class="card-body">
+            <h3>都市情感：节奏与情绪的双重张力</h3>
+            <p>都市题材更依赖情绪递进与生活细节，本专题梳理适合碎片时间观看的片段式内容与讨论要点。</p>
+            <div class="chip-row"><span class="chip">都市情感</span><span class="chip">观影感受</span></div>
+            <div class="interact-row">
+              <button class="icon-btn like-btn" data-count="57" aria-label="为都市情感点赞">👍 <span>57</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏都市情感">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="costume">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=60" alt="古装风格场景与光影效果，对应八戒影视看姑娘古装传奇专题" loading="lazy">
+          <div class="card-body">
+            <h3>古装传奇：造型与场景的叙事作用</h3>
+            <p>古装题材的服化道往往承担叙事功能。本专题从场景调度与造型细节切入，讲清专题看点的来龙去脉。</p>
+            <div class="chip-row"><span class="chip">古装传奇</span><span class="chip">场景调度</span></div>
+            <div class="interact-row">
+              <button class="icon-btn like-btn" data-count="35" aria-label="为古装传奇点赞">👍 <span>35</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏古装传奇">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guide">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=60" alt="观影设备与屏幕画面，对应八戒八戒免费影视观影指南专题" loading="lazy">
+          <div class="card-body">
+            <h3>观影指南：如何安排一晚上的片单</h3>
+            <p>根据时长、类型和情绪曲线组合片单，避免连续观看带来的疲劳感，让专题体验更顺畅。</p>
+            <div class="chip-row"><span class="chip">观影指南</span><span class="chip">片单组合</span></div>
+            <div class="interact-row">
+              <button class="icon-btn like-btn" data-count="64" aria-label="为观影指南点赞">👍 <span>64</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏观影指南">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama">
+          <img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=700&q=60" alt="剧本与镜头讨论场景，对应八戒八戒免费看姑娘剧情反转解析" loading="lazy">
+          <div class="card-body">
+            <h3>剧情反转：伏笔回收的常见方式</h3>
+            <p>好的反转往往早有铺垫。本专题整理八戒八戒免费看姑娘相关专题中常见的伏笔类型与回收节奏。</p>
+            <div class="chip-row"><span class="chip">剧情解析</span><span class="chip">伏笔回收</span></div>
+            <div class="interact-row">
+              <button class="icon-btn like-btn" data-count="48" aria-label="为剧情反转点赞">👍 <span>48</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏剧情反转">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=60" alt="观众专注观看影片的氛围画面，对应八戒影视看姑娘口碑讨论专题" loading="lazy">
+          <div class="card-body">
+            <h3>口碑讨论：观众关注点在哪里</h3>
+            <p>汇总观众高频讨论的话题，从角色塑造到节奏控制，给出更平视的观看视角与参考建议。</p>
+            <div class="chip-row"><span class="chip">口碑讨论</span><span class="chip">观众视角</span></div>
+            <div class="interact-row">
+              <button class="icon-btn like-btn" data-count="29" aria-label="为口碑讨论点赞">👍 <span>29</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏口碑讨论">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的专题，试试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:var(--surface-2)">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="tag-line">Viewing Guide</span>
+          <h2>观影指南：让“八戒八戒免费看姑娘”更好读</h2>
+          <p>从时间安排到内容选择，给出一份可执行的观影参考。</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=900&q=60" alt="客厅投影观影环境与柔和灯光，对应八戒八戒免费看姑娘观影指南配图" loading="lazy">
+        <div>
+          <h3>先选情绪，再选片长</h3>
+          <p>很多观众在看片前纠结的是“看什么”，但更有效的顺序是先确定当下的情绪状态，再匹配片长与类型。本指南从三个维度给出参考，帮助你在有限时间里获得更完整的观看体验。</p>
+          <ul>
+            <li><strong>情绪维度：</strong>轻松解压、悬疑投入、情感共鸣三类路径，各有适合的时长区间。</li>
+            <li><strong>节奏维度：</strong>连续观看时建议单次控制在两集以内，中间留出十分钟消化剧情。</li>
+            <li><strong>讨论维度：</strong>看完后记录一句最想讨论的问题，能让后续的专题阅读更有方向。</li>
+            <li><strong>设备维度：</strong>小屏更适合碎片时间，大屏更适合重视场景与光影的专题内容。</li>
+          </ul>
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="tag-line">News &amp; Analysis</span>
+          <h2>资讯解析：围绕八戒影视看姑娘的近期观察</h2>
+          <p>内容可以虚构，但阅读体验尽量真实——这里记录围绕专题的讨论脉络。</p>
+        </div>
+      </div>
+
+      <div class="article-list">
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=500&q=60" alt="影片拍摄现场与灯光设备，对应八戒八戒免费看姑娘剧集幕后资讯" loading="lazy">
+          <div>
+            <h3>幕后观察：专题内容为何需要“信息分层”</h3>
+            <p>面对大量影视信息，观众更容易被清晰的分层结构吸引。把人物、剧情、看点分开呈现，能显著降低阅读负担，也让八戒八戒免费看姑娘相关专题的检索效率更高。</p>
+            <div class="article-meta"><span>2026-11-28</span><span>剧集解析</span><span>阅读约 5 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=500&q=60" alt="影院座位与放映光束，对应八戒影视看姑娘观影环境资讯" loading="lazy">
+          <div>
+            <h3>观影环境：屏幕尺寸与内容类型的匹配</h3>
+            <p>大屏更适合强场景化的内容，小屏适合对话密集的片段。了解这一差异后，八戒八戒免费影视所整理的片单可以更灵活地安排在不同时间段观看。</p>
+            <div class="article-meta"><span>2026-11-22</span><span>观影指南</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=500&q=60" alt="热闹演出与人群氛围画面，对应八戒八戒免费看姑娘口碑话题资讯" loading="lazy">
+          <div>
+            <h3>口碑话题：观众如何形成共同讨论点</h3>
+            <p>当一部作品具备鲜明的人物动机和清晰的节奏节点时，观众更容易形成共同话题。围绕八戒八戒免费看姑娘的专题讨论，也遵循这一规律，从角色走向延伸到类型比较。</p>
+            <div class="article-meta"><span>2026-11-15</span><span>口碑讨论</span><span>阅读约 6 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=500&q=60" alt="剧本书页与笔记特写，对应八戒八戒免费看姑娘专题归档方法资讯" loading="lazy">
+          <div>
+            <h3>方法总结：如何建立自己的专题归档</h3>
+            <p>用标签记录类型与情绪，用一句话记录核心看点，是最省力的归档方式。长期坚持后，八戒八戒免费看姑娘相关内容会形成清晰个人索引，回看也更方便。</p>
+            <div class="article-meta"><span>2026-11-08</span><span>内容整理</span><span>阅读约 5 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="tag-line">FAQ</span>
+          <h2>常见问题：关于八戒八戒免费看姑娘的说明</h2>
+          <p>集中回答访客最常提出的问题。</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本站内容主要聚焦什么方向？<span class="plus">+</span></button>
+          <div class="faq-a"><p>本站围绕“八戒八戒免费看姑娘”进行影视专题整理与内容解析，重点在于类型分类、人物关系、剧情看点与观影参考，帮助影迷更有条理地浏览信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">专题分类和搜索怎么使用？<span class="plus">+</span></button>
+          <div class="faq-a"><p>在精选专题区域，可以先点分类标签缩小范围，再在搜索框输入关键词进行即时过滤。两者可以叠加使用，结果会实时显示在下方卡片列表中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏状态会保存吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>点赞与收藏属于页面内的交互反馈，点击后按钮会出现可见状态变化，便于标记你感兴趣的专题。刷新页面后状态会恢复初始显示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交自己的专题建议？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以通过页面顶部的“投稿入口”打开表单，填写标题与内容说明后提交。提交后会显示反馈提示，方便你确认操作已完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面在手机上体验如何？<span class="plus">+</span></button>
+          <div class="faq-a"><p>页面采用流式布局与媒体查询，在手机端会自动折叠导航、调整卡片列数并适配图片尺寸，确保八戒八戒免费看姑娘相关内容在小屏上同样清晰易读。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <h2>想把你的专题视角分享出来？</h2>
+        <p>如果你对八戒影视看姑娘专题有自己的观察，欢迎提交内容线索。我们会整理有价值的观点，让更多影迷看到不同的观看角度。</p>
+        <button class="btn btn-primary" id="openSubmit" type="button">打开投稿入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>八戒八戒免费看姑娘</h4>
+        <p>一个围绕影视专题与观影参考进行内容整理的中文站点，聚焦八戒八戒免费看姑娘相关话题，提供清晰、克制的信息呈现。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <a href="#topics">精选专题</a>
+        <a href="#guide">观影指南</a>
+        <a href="#articles">资讯解析</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <a href="#top">返回顶部</a>
+        <a href="#contact">投稿入口</a>
+        <a href="#topics">分类筛选</a>
+        <a href="#articles">最新资讯</a>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <p>页面内容以信息整理与观影参考为主，图片来源于第三方素材库，仅作氛围展示。</p>
+        <p>更新时间：2026年12月</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 八戒八戒免费看姑娘 · 影视专题整理与观影参考</span>
+      <span>关键词：八戒八戒免费看姑娘 / 八戒影视看姑娘 / 八戒八戒免费影视</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="closeModal" aria-label="关闭投稿窗口">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>提交你发现的专题线索或观影观察，我们会按内容价值进行整理。</p>
+    <form id="submitForm">
+      <label for="subTitle">专题标题</label>
+      <input id="subTitle" name="title" type="text" placeholder="例如：都市情感片单的节奏建议" required>
+      <label for="subContent">内容说明</label>
+      <textarea id="subContent" name="content" placeholder="简单描述专题看点与推荐理由…" required></textarea>
+      <button class="submit-btn" type="submit">提交线索</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastTimer;
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show')},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* nav active on scroll */
+  var sections=['top','topics','guide','articles','faq','contact'];
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+140, cur='top';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=y) cur=id;
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      var href=a.getAttribute('href');
+      a.classList.toggle('active',href==='#'+cur);
+    });
+    var top=document.getElementById('toTop');
+    top.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* filter + search */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#topicCards .card'));
+  var tabs=document.querySelectorAll('#filterTabs button');
+  var search=document.getElementById('topicSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchKw=(!kw||text.indexOf(kw)>-1);
+      var show=matchCat&&matchKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  tabs.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tabs.forEach(function(b){b.classList.remove('active')});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var span=btn.querySelector('span');
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      if(liked) showToast('已点赞，感谢你的支持');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制')}catch(e){showToast('复制失败，请手动复制')}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* modal */
+  var modal=document.getElementById('submitModal');
+  var openBtn=document.getElementById('openSubmit');
+  var closeBtn=document.getElementById('closeModal');
+  var form=document.getElementById('submitForm');
+  function openModal(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('subTitle').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){
+    if(e.target===modal) closeModal();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('show')) closeModal();
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    form.reset();
+    showToast('投稿线索已提交，感谢分享');
+  });
+})();
+</script>
+</body>
+</html>
